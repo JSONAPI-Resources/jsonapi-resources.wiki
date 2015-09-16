@@ -19,7 +19,7 @@ class UserResource < JSONAPI::Resource
     def apply_filter(records, filter, value, options)
       case filter
         when :phone_number
-          records.where('user_extras.phone_number = ?', value))
+          records.where('user_extras.phone_number = ?', value)
         else
           return super(records, filter, value)
       end
@@ -48,7 +48,7 @@ class UserResource < JSONAPI::Resource
     def apply_filter(records, filter, value, options)
       case filter
         when :phone_number
-          records.where('user_extras.phone_number = ?', value))
+          records.where('user_extras.phone_number = ?', value)
         else
           return super(records, filter, value)
       end
