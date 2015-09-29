@@ -1,4 +1,4 @@
-Welcome to the JSONAPI::Resources Recipes wiki!
+Welcome to the JSONAPI::Resources Wiki!
 
 The [Readme](https://github.com/cerebris/jsonapi-resources/blob/master/README.md) is the official documentation for the project. 
 
