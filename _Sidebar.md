@@ -5,4 +5,4 @@
   * Create
     * [Override create to return existing object](https://github.com/cerebris/jsonapi-resources/wiki/Override-create-to-return-existing-object)
 * [JSONAPI::Resources Tips](https://github.com/cerebris/jsonapi-resources/wiki/JSONAPI::Resources-Tips)
-* [JSONAPI::Resources Resources](https://github.com/cerebris/jsonapi-resources/wiki/JSONAPI::Resources-Resources)
+* [JSONAPI::Resources Resources & Samples](https://github.com/cerebris/jsonapi-resources/wiki/JSONAPI::Resources-Resources)
