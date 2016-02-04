@@ -62,7 +62,7 @@ Provided pagination has been enabled for your application or resource (see [READ
 **Paging Returned Resources:**
  - **`/users?page[number]={resource_page}`**
  - `{resource_page}` = the page number of the resources to be returned
- - e.g. `/users?page[offset]=10` will skip the first 10 *pages* of `user` resources in the collection, and return the 11th page
+ - e.g. `/users?page[number]=7` will skip the first 7 *pages* of `user` resources in the collection, and return the 8th page
 
 **Combining Limiting/Offsetting:**
  - **`/users?page[limit]={resource_count}&page[offset]={resource_offset}`**
