@@ -27,6 +27,7 @@ we can do the following:
 
 ## Fields
 In the case where you don't need all the attributes to be returned, you can request specific attributes be returned.
+
 **Limiting Returned Resource Attributes: `/users?fields[{resource-type}]={attribute-names}`**
  - `{resource-type}` = the *pluralized* type of model whose attributes you wish to limit (must be dasherized)
  - `{attribute-names}` = a comma separated list of the attributes you wish to be included (must be dasherized)
