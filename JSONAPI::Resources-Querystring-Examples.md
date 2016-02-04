@@ -12,6 +12,7 @@ class UserResource < JSONAPI::Resource
   attribute :email
   attribute :created_at
   attribute :updated_at
+
   paginator :offset
 end
 ```
@@ -33,3 +34,10 @@ we can do the following:
  - the sort parameter is prepended by a `-`
  - the property name must be dasherized
  - e.g. `/users?sort=-last-name` will sort the collection descending by last name (Z-A)
+
+## Pagination
+Provided pagination has been enabled for your application or resource (see [README.md](https://github.com/cerebris/jsonapi-resources#pagination)):
+
+**Limiting Returned Records `/users?page[limit]={resource_count}**
+ - `{resource_count}` = number of resources you want returned
+ - e.g. `/users?page[limit]=5` will return 5 `user` resources
