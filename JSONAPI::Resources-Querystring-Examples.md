@@ -49,6 +49,7 @@ In the case where you don't need all the attributes to be returned, you can requ
 ## Pagination
 Provided pagination has been enabled for your application or resource (see [README](https://github.com/cerebris/jsonapi-resources#pagination)):
 
+### Offset Pagination
 **Limiting Returned Resources:**
  - **`/users?page[limit]={resource_count}`**
  - `{resource_count}` = number of resources you want returned
@@ -59,11 +60,21 @@ Provided pagination has been enabled for your application or resource (see [READ
  - `{resource_offset}` = the number of records to offset by prior to returning resources
  - e.g. `/users?page[offset]=10` will skip the first 10 `user` resources in the collection
 
-**Paging Returned Resources:**
- - **`/users?page[number]={resource_page}`**
- - `{resource_page}` = the page number of the resources to be returned
- - e.g. `/users?page[number]=7` will skip the first 7 *pages* of `user` resources in the collection, and return the 8th page
-
 **Combining Limiting/Offsetting:**
  - **`/users?page[limit]={resource_count}&page[offset]={resource_offset}`**
  - e.g. `/users?page[limit]=5&page[offset]=10` will skip `user` resources 0-10 and return resources 11-15
+
+### Paged Pagination
+**Paging Returned Resources:**
+ - **`/users?page[number]={page_number}`**
+ - `{page_number}` = the page number of the resources to be returned (this is "one-based", i.e. the first page is `1`, not `0`)
+ - e.g. `/users?page[number]=7` will skip the first 7 *pages* of `user` resources in the collection, and return the 8th page
+
+**Setting Page Size:**
+ - **`/users?page[size]={page_size}`**
+ - `{page_size}` = the number of resources to be returned per page
+ - e.g. `/users?page[size]=25` will return 25 `user` resources on a single page
+
+**Combining Paging/Page Sizing:**
+ - **`/users?page[size]={page_size}&page[number]={page_number}`**
+ - e.g. `/users?page[size]=25&page[number]=5` will skip `user` resources 0-100 and return resources 101-125
