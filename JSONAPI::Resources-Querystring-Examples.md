@@ -13,7 +13,7 @@ class UserResource < JSONAPI::Resource
   attribute :created_at
   attribute :updated_at
 
-  paginator :offset
+  paginator :offset #can also operate in 'paged' mode: see README
 end
 ```
 
@@ -47,17 +47,22 @@ In the case where you don't need all the attributes to be returned, you can requ
  - e.g. `/users?sort=-last-name` will sort the collection descending by last name (Z-A)
 
 ## Pagination
-Provided pagination has been enabled for your application or resource (see [README.md](https://github.com/cerebris/jsonapi-resources#pagination)):
+Provided pagination has been enabled for your application or resource (see [README](https://github.com/cerebris/jsonapi-resources#pagination)):
 
 **Limiting Returned Resources:**
  - **`/users?page[limit]={resource_count}`**
  - `{resource_count}` = number of resources you want returned
  - e.g. `/users?page[limit]=5` will return the first 5 `user` resources
 
-**Offsetting/Paging Returned Resources:**
+**Offsetting Returned Resources:**
  - **`/users?page[offset]={resource_offset}`**
  - `{resource_offset}` = the number of records to offset by prior to returning resources
  - e.g. `/users?page[offset]=10` will skip the first 10 `user` resources in the collection
+
+**Paging Returned Resources:**
+ - **`/users?page[number]={resource_page}`**
+ - `{resource_page}` = the page number of the resources to be returned
+ - e.g. `/users?page[offset]=10` will skip the first 10 *pages* of `user` resources in the collection, and return the 11th page
 
 **Combining Limiting/Offsetting:**
  - **`/users?page[limit]={resource_count}&page[offset]={resource_offset}`**
