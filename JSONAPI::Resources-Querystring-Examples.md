@@ -38,6 +38,6 @@ we can do the following:
 ## Pagination
 Provided pagination has been enabled for your application or resource (see [README.md](https://github.com/cerebris/jsonapi-resources#pagination)):
 
-**Limiting Returned Records `/users?page[limit]={resource_count}**
+**Limiting Returned Records `/users?page[limit]={resource_count}`**
  - `{resource_count}` = number of resources you want returned
  - e.g. `/users?page[limit]=5` will return 5 `user` resources
