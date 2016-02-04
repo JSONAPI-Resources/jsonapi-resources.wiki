@@ -26,11 +26,11 @@ jsonapi_resources :users
 we can do the following:
 
 ## Sorting
-**Ascending By A Property `/users?sort={property-name}`**
+**Ascending By A Property: `/users?sort={property-name}`**
  - the property name must be dasherized
  - e.g. `/users?sort=last-name` will sort the collection ascending by last name (A-Z)
 
-**Descending By A Property `/users?sort=-{property-name}`**
+**Descending By A Property: `/users?sort=-{property-name}`**
  - the sort parameter is prepended by a `-`
  - the property name must be dasherized
  - e.g. `/users?sort=-last-name` will sort the collection descending by last name (Z-A)
@@ -38,6 +38,13 @@ we can do the following:
 ## Pagination
 Provided pagination has been enabled for your application or resource (see [README.md](https://github.com/cerebris/jsonapi-resources#pagination)):
 
-**Limiting Returned Records `/users?page[limit]={resource_count}`**
+**Limiting Returned Resources: `/users?page[limit]={resource_count}`**
  - `{resource_count}` = number of resources you want returned
- - e.g. `/users?page[limit]=5` will return 5 `user` resources
+ - e.g. `/users?page[limit]=5` will return the first 5 `user` resources
+
+**Offsetting/Paging Returned Resources: `/users?page[offset]={resource_offset}`**
+ - `{resource_offset}` = the number of records to offset by prior to returning resources
+ - e.g. `/users?page[offset]=10` will skip the first 10 `user` resources in the collection
+
+**Combining Limiting/Offsetting: `/users?page[limit]={resource_count}&page[offset]={resource_offset}`**
+ - e.g. `/users?page[limit]=5&page[offset]=10` will skip `user` resources 0-10 and return resources 11-15
