@@ -6,4 +6,4 @@ In this Wiki we will post recipes, tips and code samples to supplement the Readm
 
 * [JSONAPI::Resources Recipes](https://github.com/cerebris/jsonapi-resources/wiki/JSONAPI::Resources-Recipes)
 * [JSONAPI::Resources Tips](https://github.com/cerebris/jsonapi-resources/wiki/JSONAPI::Resources-Tips)
-* [JSONAPI::Resources Resources](https://github.com/cerebris/jsonapi-resources/wiki/JSONAPI::Resources-Resources)
+* [JSONAPI::Resources Resources and Samples](https://github.com/cerebris/jsonapi-resources/wiki/JSONAPI::Resources-Resources-and-Samples)
