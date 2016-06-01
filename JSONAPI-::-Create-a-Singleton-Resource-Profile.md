@@ -23,7 +23,9 @@ and then you need to override the find_by_key method on the profile resource:
 
 Note that your controller will also be in the singular `profile_controler.rb` not `profiles_controler.rb'
 
-then the singleton calls ( GET /profile, POST /profile, PUT /profile, DELETE /profile ) will work ( although the json api type will still be plural type: 'profiles', )
+Then the singleton calls ( GET /profile, POST /profile, PUT /profile, DELETE /profile ) will work ( although the json api type will still be plural type: 'profiles', )
+
+Note: singletons are not officially supported by the spec, so there may be clients that are not compatible with this approach.
 
 
 
