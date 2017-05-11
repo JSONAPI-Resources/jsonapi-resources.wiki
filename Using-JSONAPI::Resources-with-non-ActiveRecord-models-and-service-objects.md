@@ -1,4 +1,4 @@
-This is an example that has worked well for me in creating resources that are not explicitly backed my ActiveRecord models. Our Rails project do use ActiveRecord as our ORM, so AR is present and almost always used in conjunction with these.
+This is an example that has worked well for me in creating resources that are not explicitly backed by ActiveRecord models. Our Rails project do use ActiveRecord as our ORM, so AR is present and almost always used in conjunction with these.
 
 ## Example 1 - A very simple dashboard resource.
 
