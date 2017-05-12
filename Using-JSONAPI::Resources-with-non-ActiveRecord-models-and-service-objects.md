@@ -39,7 +39,7 @@ module Services
 
     attr_reader :id, :contacts_count, :events_count
 
-    def initialize(**args)
+    def initialize(*args)
       @id = SecureRandom.uuid
     end
 
