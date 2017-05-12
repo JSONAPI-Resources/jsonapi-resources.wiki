@@ -60,7 +60,7 @@ module Services
     end
 
     def self.all
-      new()
+      new
     end
 
     def order(*args)
@@ -169,7 +169,7 @@ module Services
 
     def call
       process_registrations
-      return self
+      self
     end
 
     def save(*args)
