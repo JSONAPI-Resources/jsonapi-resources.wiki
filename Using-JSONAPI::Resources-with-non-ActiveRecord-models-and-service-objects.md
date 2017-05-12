@@ -1,5 +1,8 @@
 This is an example that has worked well for me in creating resources that are not explicitly backed by ActiveRecord models. Our Rails project do use ActiveRecord as our ORM, so AR is present and almost always used in conjunction with these.
 
+Update:
+This recipe could (maybe should) be combined with the [Singleton Resource Example](https://github.com/cerebris/jsonapi-resources/wiki/JSONAPI-::-Create-a-Singleton-Resource-Profile)
+
 ## Example 1 - A very simple dashboard resource.
 
 We have a Vue.js client app that connects to our Rails backend. JSON:API and JSONAPI::Resources answers many of the questions about what the API should look like. In the situation of providing aggregated data such as stats found on an admin dashboard I wanted a resource that could be called with a single GET request and provide the necessary attributes. This is a slightly contrived example as we also use PostgreSQL materialized views for many of the queries that get pulled together in objects like this.
@@ -252,4 +255,3 @@ class MultiSessionRegistrationValidator < ActiveModel::Validator
   end
 end
 ```
-
