@@ -5,7 +5,7 @@ The purpose of this article is to correlate querystring parameter usage in jsona
 
 Given the example resource:
 
-```
+```ruby
 class UserResource < JSONAPI::Resource
   attribute :first_name
   attribute :last_name
