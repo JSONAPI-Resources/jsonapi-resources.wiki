@@ -1,6 +1,6 @@
 A singleton resource is a api url call that will always lead to only one resource.  A real world use case would be  "GET /profile" and "PATCH /profile" which (respectively) would get the profile record of the current user and update the record of the current record.
 
-As mentioned in the [README documentation in the routes section,](https://github.com/cerebris/jsonapi-resources#routing), you need a singular resource route without an id:
+As mentioned in the [documentation in the routes section,](http://jsonapi-resources.com/v0.10/guide/routing.html#jsonapi-resource), you need a singular resource route without an id:
 
 config/routes.rb:
 
