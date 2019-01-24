@@ -8,7 +8,8 @@ config/routes.rb:
 
 You need to record the current logged in user via a context method on one of your controllers or across all controllers using ApplicationController:
 
-    def context { user: current_user } 
+    def context 
+      { user: current_user } 
     end
 
 and then you need to override the find_by_key method on the profile resource:
