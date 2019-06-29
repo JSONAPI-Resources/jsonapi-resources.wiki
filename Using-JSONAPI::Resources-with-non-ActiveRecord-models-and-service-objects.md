@@ -124,10 +124,6 @@ module Services
       end
     end
 
-    def initialize(**_args)
-      @id = SecureRandom.uuid
-    end
-
     def call
       fail NotImplementedError.new('call needs to be implemented in subclasses and return self')
     end
@@ -209,6 +205,8 @@ module Services
         registrations.each do |registration|
           registration.save!
         end
+
+        @id = SecureRandom.uuid
       end
     end
 
